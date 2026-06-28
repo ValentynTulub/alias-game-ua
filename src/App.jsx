@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 
-const WORD_SETS = [{ file: "default.txt", name: "Тестовий набір" }];
+const WORD_SETS = [
+  { file: "default.txt", name: "500 слів" },
+  { file: "hawaii.txt", name: "Гавайська вечірка" },
+];
 const UA_LETTERS = "АБВГҐДЕЄЖЗІЇКЛМНОПРСТУФХЦЧШЩЮЯ".split("");
 
 function shuffle(words) {
