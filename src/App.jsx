@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 const WORD_SETS = [
   { file: "default.txt", name: "500 слів" },
   { file: "hawaii.txt", name: "Гавайська вечірка" },
+  { file: "dishes.txt", name: "Страви" },
 ];
 const UA_LETTERS = "АБВГҐДЕЄЖЗІЇКЛМНОПРСТУФХЦЧШЩЮЯ".split("");
 
